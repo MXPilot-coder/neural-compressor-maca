@@ -1,0 +1,24 @@
+--- a/neural_compressor/torch/algorithms/weight_only/save_load.py
++++ b/neural_compressor/torch/algorithms/weight_only/save_load.py
+@@ -47,7 +47,11 @@
+     SaveLoadFormat.HUGGINGFACE: INCWeightOnlyLinear,
+     SaveLoadFormat.DEFAULT: INCWeightOnlyLinear,
+ }
+-device_woqlinear_mapping = {"cpu": INCWeightOnlyLinear, "hpu": HPUWeightOnlyLinear}
++device_woqlinear_mapping = {
++    "cpu": INCWeightOnlyLinear,
++    "cuda": INCWeightOnlyLinear,
++    "hpu": HPUWeightOnlyLinear,
++}
+ 
+ MAX_FILE_SIZE = 5  # GB
+ cur_accelerator = get_accelerator()
+@@ -510,6 +514,8 @@
+             module_kwargs["enable_w4a8"] = True
+ 
+         # initialize the new WeightOnlyLinearClass
++        if self.device == "cuda" and WeightOnlyLinearClass is INCWeightOnlyLinear:
++            module_kwargs["device"] = self.device
+         new_module = WeightOnlyLinearClass(**module_kwargs)
+ 
+         # load quantized data of current module

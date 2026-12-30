@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "run_id": "c550-neural-compressor-20261228",
+  "source": {
+    "repository_url": "https://github.com/intel/neural-compressor",
+    "commit": "b563d708d396f1f896e8c812b4ad46b63f4c95d1",
+    "license": "Apache-2.0"
+  },
+  "evidence": {
+    "execution": "local_on_c550",
+    "status": "measured",
+    "outcome": "bounded_local_pass",
+    "review": "repeat-local",
+    "formal_e2": false,
+    "performance_claim": false
+  },
+  "files": [
+    {
+      "path": "candidate.diff",
+      "kind": "source_diff",
+      "sha256": "014ac82e8ef8b65823f6cb00622463322f786738646b629fc22d7857463dde04",
+      "size_bytes": 910
+    },
+    {
+      "path": "environment.json",
+      "kind": "environment",
+      "sha256": "00d0c0516653f618d14b1f15a2c0de44742cbe78e75bdcb4421dd354e4d7f33f",
+      "size_bytes": 924
+    },
+    {
+      "path": "evaluate.py",
+      "kind": "source_code",
+      "sha256": "3ea1c0fc782939639c1fe82814b3be5a7ad4ceca48ead8fbb0ee96954d1b3c65",
+      "size_bytes": 7558
+    },
+    {
+      "path": "EVALUATION.md",
+      "kind": "documentation",
+      "sha256": "c678c8f008cfd703df977f28bf21454cea56ea4fcc20c26271416b5e8a2a127c",
+      "size_bytes": 2051
+    },
+    {
+      "path": "EVALUATION.zh-CN.md",
+      "kind": "documentation",
+      "sha256": "ca2a76ba01e0495856989b24d3243333dc65d0de7d7fc870dce873fc3726e1d8",
+      "size_bytes": 2027
+    },
+    {
+      "path": "LICENSE",
+      "kind": "license",
+      "sha256": "c61eb7ccdfa46756c6b45df0bc2277866d7e29c4a14567e476f38f632ea1e7c8",
+      "size_bytes": 11360
+    },
+    {
+      "path": "README.md",
+      "kind": "documentation",
+      "sha256": "84691b68ae021655373e4d4304d2910c46801c46aa57fd1a1758ba4abaf7ba89",
+      "size_bytes": 2566
+    },
+    {
+      "path": "README.zh-CN.md",
+      "kind": "documentation",
+      "sha256": "beac610074dcf64a915c6514f63c344530622a5e8b7648c63b10ea0e5bb0166a",
+      "size_bytes": 2517
+    },
+    {
+      "path": "records/baseline.json",
+      "kind": "correctness_report",
+      "sha256": "038f8817dee7adf78d00951afc543d0ca399c61f597ee53c1782610458da3a05",
+      "size_bytes": 320
+    },
+    {
+      "path": "records/evidence.json",
+      "kind": "correctness_report",
+      "sha256": "c40ff8e34c6e790e860e89b81254f6ce6bde98acc0354d457aa4482787048240",
+      "size_bytes": 640
+    },
+    {
+      "path": "records/repeat.json",
+      "kind": "correctness_report",
+      "sha256": "b62663f15dbf64e4d6e01ae925f46a53941e54b7666818429f89bffeb2d3f846",
+      "size_bytes": 638
+    },
+    {
+      "path": "requirements.txt",
+      "kind": "environment",
+      "sha256": "8e2938eea935808aedaa2227f3f9b18542b5d58da5acf4d020433e6490d9b43b",
+      "size_bytes": 250
+    },
+    {
+      "path": "results.json",
+      "kind": "correctness_report",
+      "sha256": "9ca7d640f2d4dc84d35356573574bf575320bcbf6ad6a5d21c255acd3897ab96",
+      "size_bytes": 1122
+    },
+    {
+      "path": "test-suite.json",
+      "kind": "manifest",
+      "sha256": "acedc32462f193e71caf9ceb8e78854c1ffc81264eb074891d4ca73114b2822e",
+      "size_bytes": 2135
+    },
+    {
+      "path": "tests/case.py",
+      "kind": "source_code",
+      "sha256": "06ed7ed7bdb39444a41bd7c4c740785a9736323a9a7a77255013f3130a4f1f50",
+      "size_bytes": 7702
+    },
+    {
+      "path": "tests/probe.py",
+      "kind": "source_code",
+      "sha256": "6c8e62c93c2dd6fcb3f7e920f4a2354e4b690f4b07102310dbb389f7dc63889d",
+      "size_bytes": 1803
+    }
+  ],
+  "manifest_sha256": "6607db1e63bd8700368bcf181aa0fcbb9e46c1abd57444e4c257da27867bed08"
+}

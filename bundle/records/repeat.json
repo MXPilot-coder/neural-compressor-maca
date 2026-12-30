@@ -1,0 +1,36 @@
+{
+  "id": "repeat",
+  "variant": "candidate",
+  "seed": 7107,
+  "rc": 0,
+  "comparisons": [
+    {
+      "count": 40,
+      "max_abs": 0.0,
+      "over": 0,
+      "unequal": 0,
+      "seed": 7107,
+      "shape": [
+        5,
+        8
+      ]
+    },
+    {
+      "count": 40,
+      "max_abs": 0.0,
+      "over": 0,
+      "unequal": 0,
+      "seed": 7178,
+      "shape": [
+        5,
+        8
+      ]
+    }
+  ],
+  "original_log_sha256": "691e9d74d37435b5e4091d19a681ed9c47acfb067529dbfb448f1c697e21fbdd",
+  "original_receipt_sha256": "43f5ad085018c68904fb1cd60de6833b56eaacca6042d0b53766bc110d70ff3f",
+  "seeds": [
+    7107,
+    7178
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "project": "neural-compressor",
+  "source": {
+    "repository_url": "https://github.com/intel/neural-compressor",
+    "commit": "b563d708d396f1f896e8c812b4ad46b63f4c95d1",
+    "license": "Apache-2.0"
+  },
+  "archive_sha256": "1483ff7432b8acbf72da97cbfc1bac031016a499081d64d686283e621f7efc34",
+  "after": {
+    "stock": {
+      "neural_compressor/torch/algorithms/weight_only/save_load.py": "8c69c7c2bc90b5331420b2b8c592e51e2358577fc7afbe243a3542d6789cde86"
+    },
+    "candidate": {
+      "neural_compressor/torch/algorithms/weight_only/save_load.py": "bd9cdc1753b338f48486bcd972344f55706c4608aaff491205dc7b2a097bcda3"
+    }
+  },
+  "frames": {},
+  "evaluator": "evaluate.py",
+  "result": "results.json",
+  "command": "python3 -IB evaluate.py --run --archive upstream.tar.gz",
+  "entry": "probe.py",
+  "marker": "MXP_PROBE_OK",
+  "fixtures": [
+    {
+      "type": "seeded_python",
+      "path": "tests/case.py",
+      "sha256": "06ed7ed7bdb39444a41bd7c4c740785a9736323a9a7a77255013f3130a4f1f50"
+    }
+  ],
+  "cases": [
+    {
+      "id": "baseline",
+      "variant": "stock",
+      "driver": "probe",
+      "seed": 1903,
+      "expected_rc": 1,
+      "required": true,
+      "zh": "核对原版阻塞",
+      "en": "Confirm the original baseline failure",
+      "failure_contains": [
+        "KeyError: 'cuda'"
+      ],
+      "reject": [],
+      "require_over": false
+    },
+    {
+      "id": "evidence",
+      "variant": "candidate",
+      "driver": "probe",
+      "seed": 1903,
+      "expected_rc": 0,
+      "required": true,
+      "zh": "核对设备输出、CPU 参考和退出状态",
+      "en": "Check device output, CPU reference and exit status",
+      "failure_contains": [],
+      "reject": [],
+      "require_over": false
+    },
+    {
+      "id": "repeat",
+      "variant": "candidate",
+      "driver": "probe",
+      "seed": 7107,
+      "expected_rc": 0,
+      "required": true,
+      "zh": "核对设备输出、CPU 参考和退出状态",
+      "en": "Check device output, CPU reference and exit status",
+      "failure_contains": [],
+      "reject": [],
+      "require_over": false
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "device": "MetaX C550, 50%, 32000 MiB",
+  "torch": "2.10.0+metax3.10.2.6",
+  "maca": "3.10.2.6",
+  "python": "3.12",
+  "image_digest": null,
+  "observed_packages": {},
+  "extra_wheels": {
+    "prettytable": {
+      "wheel": "prettytable-3.19.0-py3-none-any.whl",
+      "sha256": "66d0eaf75f21198e92ce09e59a12c140be76c78b8a89252e7e87ac8994f96383"
+    },
+    "py-cpuinfo": {
+      "wheel": "py_cpuinfo-9.0.0-py3-none-any.whl",
+      "sha256": "859625bc251f64e21f077d099d4162689c762b5d6a4c3c97553d56241c9674d5"
+    }
+  },
+  "base_inventory_at_packaging": {
+    "torch": "2.10.0+metax3.10.2.6",
+    "torchvision": "0.25.0+metax3.10.2.6torch2.10",
+    "transformers": "5.24.1",
+    "numpy": "1.26.4",
+    "scipy": "1.16.0",
+    "pillow": "11.2.1",
+    "triton": "3.6.0+metax3.10.2.6torch2.10",
+    "einops": "0.8.1",
+    "flashinfer": "0.2.6+metax3.10.2.6torch2.10",
+    "safetensors": "0.8.0",
+    "packaging": "26.4"
+  }
+}

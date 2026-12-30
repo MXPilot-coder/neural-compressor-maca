@@ -1,0 +1,46 @@
+{
+  "source": {
+    "repository_url": "https://github.com/intel/neural-compressor",
+    "commit": "b563d708d396f1f896e8c812b4ad46b63f4c95d1",
+    "license": "Apache-2.0"
+  },
+  "project": "Neural Compressor",
+  "description": "Neural Compressor · MetaX C550 | RTN INT4 权重量化及 INC 格式权重重载。含补丁、可复现输入、离线校验与本机实测记录。限定范围研究版。",
+  "group": "Quantization",
+  "tier": "repeat-local",
+  "execution": "local_on_c550",
+  "snapshot": "2026-12-22",
+  "plan_sha256": null,
+  "original_harness_sha256": "6c8e62c93c2dd6fcb3f7e920f4a2354e4b690f4b07102310dbb389f7dc63889d",
+  "official_e2": false,
+  "official_e3": false,
+  "value": 71.25,
+  "dimensions": [
+    3,
+    3,
+    3,
+    2,
+    3
+  ],
+  "score_kind": "registered",
+  "checks": {
+    "baseline": {
+      "passed": true,
+      "rc": 1,
+      "elements": 0,
+      "max_abs": null
+    },
+    "evidence": {
+      "passed": true,
+      "rc": 0,
+      "elements": 80,
+      "max_abs": 0.0
+    },
+    "repeat": {
+      "passed": true,
+      "rc": 0,
+      "elements": 80,
+      "max_abs": 0.0
+    }
+  }
+}
